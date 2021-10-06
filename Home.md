@@ -2,7 +2,7 @@ Connor Martin: Home Page <br>
 Student ID: 22134458 <br>
 Course: BSc Software Engineering <br>
 <br><br>
-A paragraph of your interests in computing and why you enrolled in your course
+<p>I'm into video games, military history and cooking. I joined the course first to provide me practical ways of connecting with other budding developers/engineers as well as secure myself more in a social aspect (an area I was honestly lacking in), I hope the course can refine my Object Orientated Programming as well as provide me better inspiration for projects of my own</p>
 CO452 Lesson : {Fri 13:00 Derek}
 
     App21-01-Enrollments
