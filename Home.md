@@ -5,7 +5,7 @@ Course: BSc Software Engineering <br>
 <p>I'm into video games, military history and cooking. I joined the course first to provide me practical ways of connecting with other budding developers/engineers as well as secure myself more in a social aspect (an area I was honestly lacking in), I hope the course can refine my Object Orientated Programming as well as provide me better inspiration for projects of my own</p>
 CO452 Lesson : {Fri 13:00 Derek}
 
-    App21-01-Enrollments (https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/tree/master/app211-enrollments)
+    App21-01-Enrollments (<a>https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/tree/master/app211-enrollments</a>)
     App21-02-Grades
     App21-03-Products
     App21-04-Stock
