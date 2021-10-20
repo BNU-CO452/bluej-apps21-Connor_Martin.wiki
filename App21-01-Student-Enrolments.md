@@ -1,7 +1,7 @@
 
 
 
-Description
+# Description
 
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
 See BSc Awards
@@ -36,11 +36,10 @@ BB1BMI1 	BSc Business Management and Information Technology
 
 ![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST01%20SCREENSHOT.PNG)<br>
 
-Enrolments Tests Stage 1
 
 
-Tests Stage 1
-New Requirements
+# Tests Stage 1
+## New Requirements
 
     A new class called Module and create a suitable constructor
     Variables for the code, title and credit value for a Module
@@ -51,7 +50,7 @@ New Requirements
     A method in the course class to add a module to a course.
     A modified Course print method that prints the details of the course and the module
 
-Testing Requirements Stage 2
+# Testing Requirements Stage 2
 
     Create a new module with code "CO452" and title "Programming Concepts"
     Print out the details of this module (credit should be 0)
@@ -61,14 +60,14 @@ Testing Requirements Stage 2
     Add this module as part of the course
     Print out the details of the course's module
 
-Student Testing
+# Student Testing
 
 ![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST02%20SCREENSHOT.PNG)<br>
 
-Enrolments Tests Stage 1
-Tests Stage 1 <br>
+# Enrolments Tests Stage 1
+## Tests Stage 1 <br>
 [Test 1 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test01.txt)<br><br>
-Tests Stage 2 <br>
+## Tests Stage 2 <br>
 [Test 2 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test02.txt)<br><br>
 BlueJ UML Design
 
