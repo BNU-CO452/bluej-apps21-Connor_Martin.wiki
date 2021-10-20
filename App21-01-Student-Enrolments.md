@@ -1,7 +1,6 @@
-![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST01%20SCREENSHOT.PNG)<br>
-[Test 1 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test01.txt)<br><br>
-![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST02%20SCREENSHOT.PNG)<br>
-[Test 2 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test02.txt)
+
+
+
 Description
 
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
@@ -35,11 +34,10 @@ BT1SFT1 	BSc Software Engineering
 BB1DSC1 	BSc Data Science
 BB1BMI1 	BSc Business Management and Information Technology
 
-To be replaced by students own screen shot
+![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST01%20SCREENSHOT.PNG)<br>
 
 Enrolments Tests Stage 1
 
-To be replaced by a link to the students own text file
 
 Tests Stage 1
 New Requirements
@@ -65,13 +63,13 @@ Testing Requirements Stage 2
 
 Student Testing
 
-To be replaced by students own screen shot including the students own details
+![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/TEST02%20SCREENSHOT.PNG)<br>
 
 Enrolments Tests Stage 1
-
-To be replaced by links to the students own text files
-
-Tests Stage 1 Tests Stage 2
+Tests Stage 1 <br>
+[Test 1 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test01.txt)<br><br>
+Tests Stage 2 <br>
+[Test 2 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app211-enrollments/Test02.txt)<br><br>
 BlueJ UML Design
 
 App211 Class Diagram
