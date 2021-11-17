@@ -31,7 +31,7 @@ Personalise the products the product list so that it is unique to you, and chang
 Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 Advanced Requirements
 
-Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.
+Add a feature so that it is possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.
 Testing
 Stage 1: Testing Product
 
@@ -49,9 +49,9 @@ Test your app by:-
     Add the two products to the stock list
     Print the details of the stock list
 
-to be replaced by the student Product Tests
+![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app213-products/test_image_1.PNG)<br>
 
-this image should be replaced by a screen shot taken by the student
+![](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app213-products/test_image_2.PNG)<br>
 Stage 2: Testing StockDemo
 
 Test stage 2 of your app by:-
@@ -68,15 +68,17 @@ Test stage 2 of your app by:-
 
 To be added by the student
 
-A Link to the Terminal Window Printout of Tests Stage 1
-A Link to the Terminal Window Printout of Tests Stage 2
+A Link to the Terminal Window Printout of Tests Stage 1<br>
+[Test 1 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app213-products/test_1.txt)<br><br>
+A Link to the Terminal Window Printout of Tests Stage 2<br>
+[Test 2 Terminal Output](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/blob/master/app213-products/test_2.txt)<br><br>
 Evaluation
 
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 To be Added by the student
-
-    Feature/Improvement/Limitation
+    
+    Stock limits/Add auto stock feature/unsure how to handle if buy more than max
     Feature/Improvement/Limitation
     Feature/Improvement/Limitation
     Feature/Improvement/Limitation
