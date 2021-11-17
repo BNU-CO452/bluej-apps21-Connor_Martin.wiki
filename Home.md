@@ -7,7 +7,7 @@ CO452 Lesson : {Fri 13:00 Derek}
 
     App21-01-Enrollments [App 211](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/tree/master/app211-enrollments)
     App21-02-Grades
-    App21-03-Products
+    App21-03-Products [App 213](https://github.com/BNU-CO452/bluej-apps21-Connor_Martin/tree/master/app213-products)
     App21-04-Stock
     App21-05-Songs
     App21-06-Zuul
