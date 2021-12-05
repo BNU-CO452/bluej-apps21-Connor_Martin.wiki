@@ -71,17 +71,17 @@ Black Box Testing (10 marks)
 
 The student must complete the following black box tests. The actual product name and id can be changed
 Test No 	Proposed Test 	Data Entered 	Expected Result 	Actual Result 	Comments
-01 	Print products 	"print" 	10 Products printed 		Added as expected
-02 	Quit App 	"quit" 	Application ends 		        Ends the program
-03 	Add Product 	"add", new ID and name 	Product added 		Adds as expected, checks id for number
-04 	Add Product 	"add", existing ID 	Error Message 		returns message and doesn't add id
-05 	Remove Product 	"remove", existing ID 	Product Removed         removes product as expected
-06 	Remove Product 	"remove", non-existing ID 	Error Message 	 doesn't remove anything and reports that no product exists
-07 	Buy Product 	"buy", id = 100, amount = 4 	Stock increased by 4 	increases stock quantity as expeceted
-08 	Sell Product 	"sell", id = 100, amount = 4 	Stock decreased by 4 	decreases stock quantity
-09 	Search Products 	"search", name = "xxx" 	Products that match "xxx"  searches by whatever is input as expected	
-10 	Low stock Products 	"low stock", quantity = 1 	List of low stock products  returns list of products as expected	
-11 	Re-stock Products 	"re-stock", quantity = 1 	List of products re-stocked 	restocks all products found to specified level	
+1. 	Print products 	"print" 	10 Products printed 		Added as expected
+2.	Quit App 	"quit" 	Application ends 		        Ends the program
+3. 	Add Product 	"add", new ID and name 	Product added 		Adds as expected, checks id for number
+4. 	Add Product 	"add", existing ID 	Error Message 		returns message and doesn't add id
+5. 	Remove Product 	"remove", existing ID 	Product Removed         removes product as expected
+6. 	Remove Product 	"remove", non-existing ID 	Error Message 	 doesn't remove anything and reports that no product exists
+7. 	Buy Product 	"buy", id = 100, amount = 4 	Stock increased by 4 	increases stock quantity as expeceted
+8. 	Sell Product 	"sell", id = 100, amount = 4 	Stock decreased by 4 	decreases stock quantity
+9. 	Search Products 	"search", name = "xxx" 	Products that match "xxx"  searches by whatever is input as expected	
+10. 	Low stock Products 	"low stock", quantity = 1 	List of low stock products  returns list of products as expected	
+11. 	Re-stock Products 	"re-stock", quantity = 1 	List of products re-stocked 	restocks all products found to specified level	
 
 The student must provide a link to a text file recording (or recordings) of this testing from a terminal window
 
